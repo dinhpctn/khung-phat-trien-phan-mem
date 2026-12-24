@@ -1,0 +1,359 @@
+{
+ "ghi_chu": "Danh mục cổng kiểm soát. tai_lieu và truy_vet khai theo mức 1, 2, 3. Sửa tệp này là sửa quy chuẩn chung.",
+ "cong": [
+  {
+   "ma": "C0",
+   "ten": "Khởi tạo và phân mức",
+   "muc": [
+    1,
+    2,
+    3
+   ],
+   "tai_lieu": {
+    "1": [
+     "00-ho-so-du-an.md"
+    ],
+    "2": [
+     "00-ho-so-du-an.md"
+    ],
+    "3": [
+     "00-ho-so-du-an.md"
+    ]
+   }
+  },
+  {
+   "ma": "C1",
+   "ten": "Khảo sát nhu cầu",
+   "muc": [
+    3
+   ],
+   "tai_lieu": {
+    "3": [
+     "khao-sat-nhu-cau.md",
+     "01-brd.md"
+    ]
+   }
+  },
+  {
+   "ma": "C2",
+   "ten": "Đặc tả yêu cầu",
+   "muc": [
+    1,
+    2,
+    3
+   ],
+   "tai_lieu": {
+    "1": [
+     "dac-ta-gon.md"
+    ],
+    "2": [
+     "khao-sat-nhu-cau.md",
+     "02-srs.md",
+     "03-frd.md",
+     "04-use-cases.md",
+     "nghiem-thu.md"
+    ],
+    "3": [
+     "02-srs.md",
+     "03-frd.md",
+     "04-use-cases.md",
+     "05-user-stories.md",
+     "nghiem-thu.md"
+    ]
+   }
+  },
+  {
+   "ma": "C3",
+   "ten": "Giao diện",
+   "muc": [
+    2,
+    3
+   ],
+   "tai_lieu": {
+    "2": [
+     "10-ui-ux.md"
+    ],
+    "3": [
+     "10-ui-ux.md"
+    ]
+   }
+  },
+  {
+   "ma": "C4",
+   "ten": "Thiết kế dữ liệu và kiến trúc",
+   "muc": [
+    2,
+    3
+   ],
+   "tai_lieu": {
+    "2": [
+     "06-erd.md",
+     "09-detailed-design.md",
+     "12-an-toan-du-lieu.md"
+    ],
+    "3": [
+     "06-erd.md",
+     "07-data-flow.md",
+     "08-high-level-design.md",
+     "09-detailed-design.md",
+     "12-an-toan-du-lieu.md"
+    ]
+   },
+   "kiem": [
+    "nguon_ai",
+    "ma_hoa_bi_mat"
+   ]
+  },
+  {
+   "ma": "C5",
+   "ten": "Kế hoạch triển khai",
+   "muc": [
+    1,
+    2,
+    3
+   ],
+   "mo_khoa_ma_nguon": true,
+   "tai_lieu": {
+    "1": [
+     "ke-hoach-trien-khai.md"
+    ],
+    "2": [
+     "11-test-cases.md",
+     "ke-hoach-trien-khai.md"
+    ],
+    "3": [
+     "11-test-cases.md",
+     "ke-hoach-trien-khai.md"
+    ]
+   },
+   "kiem": [
+    "nguon_ai"
+   ]
+  },
+  {
+   "ma": "C6",
+   "ten": "Hoàn thành xây dựng",
+   "muc": [
+    3
+   ],
+   "kiem": [
+    "hang_muc",
+    "test_ac"
+   ],
+   "tai_lieu": {
+    "3": []
+   }
+  },
+  {
+   "ma": "C7",
+   "ten": "Kiểm chứng độc lập",
+   "muc": [
+    1,
+    2,
+    3
+   ],
+   "kiem": [
+    "hang_muc",
+    "test_ac",
+    "phat_hien"
+   ],
+   "tai_lieu": {
+    "1": [
+     "review.md"
+    ],
+    "2": [
+     "review.md",
+     "doi-soat.md"
+    ],
+    "3": [
+     "review.md",
+     "doi-soat.md"
+    ]
+   }
+  },
+  {
+   "ma": "C8",
+   "ten": "Triển khai và nghiệm thu",
+   "muc": [
+    2,
+    3
+   ],
+   "tai_lieu": {
+    "2": [
+     "13-deployment.md",
+     "14-van-hanh.md",
+     "bien-ban-nghiem-thu.md"
+    ],
+    "3": [
+     "13-deployment.md",
+     "14-van-hanh.md",
+     "bien-ban-nghiem-thu.md"
+    ]
+   }
+  }
+ ],
+ "truy_vet": [
+  {
+   "ma": "NC",
+   "tu": "khao-sat-nhu-cau.md",
+   "den": "02-srs.md",
+   "muc": [
+    2
+   ],
+   "cong": "C2"
+  },
+  {
+   "ma": "NC",
+   "tu": "khao-sat-nhu-cau.md",
+   "den": "01-brd.md",
+   "muc": [
+    3
+   ],
+   "cong": "C1"
+  },
+  {
+   "ma": "BR",
+   "tu": "01-brd.md",
+   "den": "02-srs.md",
+   "muc": [
+    3
+   ],
+   "cong": "C2"
+  },
+  {
+   "ma": "FR",
+   "tu": "02-srs.md",
+   "den": "03-frd.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C2"
+  },
+  {
+   "ma": "F",
+   "tu": "03-frd.md",
+   "den": "04-use-cases.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C2"
+  },
+  {
+   "ma": "UC",
+   "tu": "04-use-cases.md",
+   "den": "05-user-stories.md",
+   "muc": [
+    3
+   ],
+   "cong": "C2"
+  },
+  {
+   "ma": "UC",
+   "tu": "04-use-cases.md",
+   "den": "nghiem-thu.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C2"
+  },
+  {
+   "ma": "NFR",
+   "tu": "02-srs.md",
+   "den": "08-high-level-design.md",
+   "muc": [
+    3
+   ],
+   "cong": "C4"
+  },
+  {
+   "ma": "F",
+   "tu": "03-frd.md",
+   "den": "09-detailed-design.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C4"
+  },
+  {
+   "ma": "BRule",
+   "tu": "03-frd.md",
+   "den": "09-detailed-design.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C4"
+  },
+  {
+   "ma": "BRule",
+   "tu": "03-frd.md",
+   "den": "11-test-cases.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C5"
+  },
+  {
+   "ma": "AC",
+   "tu": "nghiem-thu.md",
+   "den": "11-test-cases.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C5"
+  },
+  {
+   "ma": "F",
+   "tu": "03-frd.md",
+   "den": "ke-hoach-trien-khai.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C5"
+  },
+  {
+   "ma": "MH",
+   "tu": "10-ui-ux.md",
+   "den": "ke-hoach-trien-khai.md",
+   "muc": [
+    2,
+    3
+   ],
+   "cong": "C5"
+  },
+  {
+   "ma": "US",
+   "tu": "05-user-stories.md",
+   "den": "ke-hoach-trien-khai.md",
+   "muc": [
+    3
+   ],
+   "cong": "C5"
+  },
+  {
+   "ma": "F",
+   "tu": "dac-ta-gon.md",
+   "den": "ke-hoach-trien-khai.md",
+   "muc": [
+    1
+   ],
+   "cong": "C5"
+  },
+  {
+   "ma": "AC",
+   "tu": "dac-ta-gon.md",
+   "den": "ke-hoach-trien-khai.md",
+   "muc": [
+    1
+   ],
+   "cong": "C5"
+  }
+ ]
+}

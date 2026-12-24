@@ -1,0 +1,5 @@
+Tiếp tục dự án này. Trước khi làm gì:
+1. Đọc CLAUDE.md (hoặc AGENTS.md), docs/ke-hoach-trien-khai.md (nếu có) và mục cuối của docs/prompt-log.md.
+2. Chạy git status và python tools/khung.py.
+3. Báo tôi: đang ở cổng nào, việc gì dở, tệp nào chưa commit, test có đang đạt không, bước tiếp theo nên là gì.
+Dừng chờ tôi đồng ý, chưa sửa tệp.

@@ -1,0 +1,6 @@
+Sửa docs/[điền tên tệp]:
+1. Mục [điền]: [điền sai gì]. Đổi thành: [điền muốn thế nào].
+2. Mục [điền]: [điền sai gì]. Đổi thành: [điền muốn thế nào].
+
+Không viết lại tài liệu. Giữ nguyên các mục khác và mã đã cấp. Thêm một dòng vào Lịch sử thay đổi.
+Cuối cùng, liệt kê các chỗ khác và các tài liệu khác bị ảnh hưởng bởi thay đổi này.

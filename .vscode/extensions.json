@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "anthropic.claude-code",
+    "ms-python.python",
+    "ms-dotnettools.csharp",
+    "Oracle.sql-developer",
+    "bierner.markdown-mermaid"
+  ]
+}

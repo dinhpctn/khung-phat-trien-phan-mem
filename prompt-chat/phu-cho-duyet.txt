@@ -1,0 +1,7 @@
+Với các tệp docs/[điền các tệp của cổng này]:
+1. Kiểm tra không còn TBD, [ĐỀ XUẤT], chỗ chưa điền. Còn thì liệt kê và dừng.
+2. Đổi dòng trạng thái thành "> Trạng thái: CHỜ DUYỆT".
+3. Chạy python tools/khung.py cong [điền mã cổng, ví dụ C2] và báo nguyên văn kết quả.
+4. Cổng chưa đạt: nêu nguyên nhân từng dòng và cách sửa đề nghị, chờ tôi đồng ý.
+
+Không chạy lệnh duyệt cổng. Không tự điền thông tin còn thiếu để cổng đạt.

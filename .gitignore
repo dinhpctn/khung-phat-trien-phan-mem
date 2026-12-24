@@ -1,0 +1,15 @@
+.env
+.env.*
+secrets/
+*.dpapi
+du-lieu-that/
+du-lieu-noi-bo/
+du-lieu-khach-hang/
+publish/
+bin/
+obj/
+dist/
+node_modules/
+.venv/
+__pycache__/
+.claude/settings.local.json

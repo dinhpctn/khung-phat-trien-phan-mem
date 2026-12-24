@@ -1,0 +1,5 @@
+Tôi đồng ý kế hoạch. Chỉ làm các việc sau, CHƯA viết mã:
+1. Lưu kế hoạch vào docs/ke-hoach-trien-khai.md theo mẫu mau/ke-hoach-trien-khai.md, mọi hạng mục ở trạng thái "Chưa làm".
+2. Bổ sung CLAUDE.md phần đã thống nhất, giữ dưới 80 dòng.
+3. Ghi lượt này vào docs/prompt-log.md.
+4. Chạy python tools/khung.py truy-vet và báo kết quả.

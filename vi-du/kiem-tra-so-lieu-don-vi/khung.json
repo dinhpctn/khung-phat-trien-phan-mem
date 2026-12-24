@@ -1,0 +1,18 @@
+{
+  "phien_ban_khung": "1.6",
+  "ma_ung_dung": "KTSL",
+  "muc": 1,
+  "ma_nguon": [
+    "src",
+    "tests"
+  ],
+  "thu_muc_test": [
+    "tests"
+  ],
+  "bo_tai_lieu": {},
+  "bo_qua_quet_bi_mat": [
+    "__pycache__"
+  ],
+  "cong_cu_ai": "cong_cong",
+  "dung_rag_finetune": false
+}

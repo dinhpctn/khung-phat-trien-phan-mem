@@ -1,0 +1,15 @@
+{
+  "claudeCode.attachSelection": false,
+  "claudeCode.attachOpenFile": false,
+  "search.exclude": {
+    "du-lieu-that": true,
+    "du-lieu-noi-bo": true,
+    "du-lieu-khach-hang": true,
+    "secrets": true,
+    "nhat-ky": true
+  },
+  "files.encoding": "utf8",
+  "files.associations": {
+    "*.dpapi": "plaintext"
+  }
+}

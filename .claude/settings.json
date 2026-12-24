@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "disableBypassPermissionsMode": "disable",
+    "deny": [
+      "Read(.env)", "Read(**/*.dpapi)", "Read(~/AppData/Local/MatKhauUngDung/**)", "Read(.env.*)", "Read(secrets/**)", "Read(du-lieu-that/**)", "Read(du-lieu-noi-bo/**)", "Read(du-lieu-khach-hang/**)",
+      "Edit(/docs/so-duyet-cong.csv)", "Edit(/nhat-ky/**)",
+      "Bash(git push *)", "PowerShell(git push *)"
+    ],
+    "ask": ["Bash(git commit *)", "PowerShell(git commit *)", "Edit(/.claude/**)", "Edit(/.agents/**)", "Edit(/.githooks/**)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Write|Edit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {"type": "command", "command": "python", "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/bao_ve.py"], "timeout": 20}
+        ]
+      }
+    ]
+  }
+}

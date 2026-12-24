@@ -1,0 +1,6 @@
+Theo CLAUDE.md. Đọc docs/review.md, chỉ xử lý các phát hiện có Quyết định là "Chấp nhận" và cột Đã sửa chưa ghi "Rồi". Làm từng phát hiện, mức Cao trước:
+1. Nguyên nhân là đặc tả thiếu hoặc sai: dừng, báo tôi dùng /gd9-thay-doi.
+2. Nguyên nhân là mã: viết test tái hiện, sửa nhỏ nhất, chạy toàn bộ test.
+3. Ghi "Rồi" vào cột Đã sửa. Không sửa cột Quyết định, Lý do.
+
+Báo cáo: phát hiện | tệp đã sửa | test | kết quả. Không sửa phát hiện đã bác bỏ.

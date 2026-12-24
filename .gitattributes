@@ -1,0 +1,4 @@
+.githooks/* text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.csv -text

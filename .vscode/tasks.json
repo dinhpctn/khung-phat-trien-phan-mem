@@ -1,0 +1,136 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Khung: dự án đang ở đâu",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/khung.py"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Khung: kiểm tra một cổng",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/khung.py",
+        "cong",
+        "${input:cong}"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Khung: NGƯỜI duyệt cổng",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/khung.py",
+        "duyet",
+        "${input:cong}",
+        "--nguoi",
+        "${input:nguoi}"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Khung: truy vết",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/khung.py",
+        "truy-vet"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Khung: quét mật khẩu",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/khung.py",
+        "bi-mat"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Khung: tự kiểm lớp chặn",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/khung.py",
+        "tu-kiem"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "Khung: đồng bộ câu lệnh sang Antigravity",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "tools/khung.py",
+        "dong-bo"
+      ],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "cong",
+      "type": "pickString",
+      "description": "Cổng nào?",
+      "options": [
+        "C0",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8"
+      ]
+    },
+    {
+      "id": "nguoi",
+      "type": "promptString",
+      "description": "Họ tên người duyệt"
+    }
+  ]
+}

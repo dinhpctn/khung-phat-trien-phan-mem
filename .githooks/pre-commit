@@ -1,0 +1,3 @@
+#!/bin/sh
+# Chạy trước mỗi commit, không phụ thuộc phần mềm soạn mã hay công cụ AI
+exec python tools/khung.py truoc-commit

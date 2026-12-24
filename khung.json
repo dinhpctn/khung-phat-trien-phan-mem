@@ -1,0 +1,23 @@
+{
+  "phien_ban_khung": "1.6",
+  "ma_ung_dung": "UNGDUNG",
+  "muc": 2,
+  "ma_nguon": [
+    "src",
+    "tests"
+  ],
+  "thu_muc_test": [
+    "tests"
+  ],
+  "bo_tai_lieu": {},
+  "bo_qua_quet_bi_mat": [
+    "node_modules",
+    "bin",
+    "obj",
+    "dist",
+    "publish",
+    ".venv"
+  ],
+  "cong_cu_ai": "cong_cong",
+  "dung_rag_finetune": false
+}

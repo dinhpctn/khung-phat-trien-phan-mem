@@ -1,0 +1,17 @@
+{
+  "bao-ve-khung": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import os,runpy;runpy.run_path(next(p for p in ('.agents/hooks/bao_ve_ag.py','hooks/bao_ve_ag.py') if os.path.exists(p)),run_name='__main__')\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

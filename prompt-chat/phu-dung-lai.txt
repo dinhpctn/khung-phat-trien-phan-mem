@@ -1,0 +1,4 @@
+Dừng lại. Bạn đang làm ngoài phạm vi.
+1. Liệt kê mọi tệp bạn đã tạo hoặc sửa trong lượt này.
+2. Đánh dấu tệp nào ngoài phạm vi [điền hạng mục hoặc tài liệu đang làm].
+3. Đề nghị cách hoàn tác riêng các tệp đó, không ảnh hưởng thay đổi khác. Chờ tôi đồng ý.

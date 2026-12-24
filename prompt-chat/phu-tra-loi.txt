@@ -1,0 +1,7 @@
+Cập nhật docs/[điền tên tệp] theo câu trả lời của tôi:
+1. [điền câu hỏi mở số 1]: [điền câu trả lời]
+2. [điền câu hỏi mở số 2]: [điền câu trả lời]
+3. Câu nào tôi ghi "chưa rõ" thì giữ nguyên TBD.
+
+Chỉ sửa các mục liên quan. Giữ nguyên mã đã cấp. Ghi câu trả lời vào bảng Câu hỏi mở và thêm một dòng vào Lịch sử thay đổi.
+Cuối cùng, liệt kê các chỗ khác trong tài liệu bị ảnh hưởng và câu hỏi còn lại.

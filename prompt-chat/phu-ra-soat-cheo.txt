@@ -1,0 +1,3 @@
+Dùng tác tử ra-soat-dac-ta rà docs/[điền các tệp của cổng này].
+
+Trả về bảng của tác tử, xếp vấn đề chặn việc viết mã lên đầu. Với mỗi vấn đề, đề nghị một câu hỏi ngắn để tôi trả lời. Chưa sửa tệp nào.
